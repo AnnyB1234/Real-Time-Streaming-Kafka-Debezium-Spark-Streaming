@@ -7,9 +7,7 @@
 4. [Software Requirements for Running the Project](#software-requirements-for-running-the-project)
 5. [How to Run](#how-to-run)
 6. [Dashboards](#dashboards)
-7. [Acknowledgments](#acknowledgments)
-8. [Conclusion](#conclusion)
-9. [Contacts](#contacts)
+7. [Conclusion](#conclusion)
 
 ## Project Overview
 This project demonstrates real-time data streaming and processing architecture using Kafka, Spark Streaming, and Debezium for capturing CDC (Change Data Capture) events. The pipeline collects transaction data, processes it in real time, and updates a dashboard to display real-time analytics for smartphone data.
@@ -227,15 +225,7 @@ Here's a preview of the real-time dashboard:
 
 ![Dashboard Overview](images/dashboard.png)
 
-you can watch the demo video <a href="https://www.youtube.com/watch?v=OeddlyLVAuQ" target="_blank">here</a> 
-
-## Acknowledgments
-Special thanks to the teams and open-source communities behind Kafka, Spark Streaming, Debezium, and Docker for making this project possible.
 
 ## Conclusion
 This project showcases how CDC and real-time data processing can be implemented using Kafka, Debezium, and Spark Streaming. It demonstrates a complete flow from data ingestion to processing and visualization in a dashboard.
 
-## Contacts
-- **Developer**: Aymane-MG [Data & Software Engineer]
-- **Email**: aymanemaghouti16@gmail.com
-- **LinkedIn:** <a href="https://www.linkedin.com/in/aymane-maghouti/" target="_blank">Aymane Maghouti</a><br>
